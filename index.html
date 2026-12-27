@@ -1,0 +1,1199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Taabish Khan's Cloud and DevOps engineering portfolio, featuring Linux, networking, AWS, Azure, automation and infrastructure projects.">
+
+  <meta name="author" content="Taabish Khan">
+
+  <title>Taabish Khan | Cloud & DevOps Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Devicon: Technology logos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- Animated network background -->
+  <canvas id="networkCanvas" aria-hidden="true"></canvas>
+
+  <!-- Linux-style loading screen -->
+  <div class="boot-screen" id="bootScreen">
+    <div class="boot-terminal">
+
+      <div class="terminal-heading">
+        <span class="terminal-dot red"></span>
+        <span class="terminal-dot yellow"></span>
+        <span class="terminal-dot green"></span>
+        <span>taabish@cloudops: ~</span>
+      </div>
+
+      <div class="terminal-body">
+        <p><span class="terminal-green">[ OK ]</span> Initializing portfolio...</p>
+        <p><span class="terminal-green">[ OK ]</span> Loading infrastructure modules...</p>
+        <p><span class="terminal-green">[ OK ]</span> Starting CloudOps interface...</p>
+        <p><span class="terminal-blue">[ READY ]</span> Welcome, visitor.</p>
+
+        <div class="boot-progress">
+          <span></span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+
+    <nav class="navbar container">
+
+      <a href="#home" class="logo">
+        CLOUDNEX<span>.</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+
+      </div>
+      <a href="assets/resume.pdf"
+             class="resume-btn"
+             download>
+            <i class="fas fa-download"></i>
+              Download Resume
+      </a>
+
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- =================================
+         HOME SECTION
+    ================================== -->
+
+    <section class="hero section" id="home">
+
+      <div class="container hero-layout">
+
+        <div class="hero-content reveal">
+
+          <div class="availability">
+            <span class="status-dot"></span>
+            CLOUD & DEVOPS CAREER JOURNEY
+          </div>
+
+          <p class="eyebrow">HELLO, I'M</p>
+
+          <h1>
+            Taabish<br>
+            <span class="gradient-text">Khan.</span>
+          </h1>
+
+          <div class="hero-role">
+            <span id="typingText">Aspiring Cloud Engineer</span>
+            <span class="cursor">|</span>
+          </div>
+
+          <p class="hero-description">
+            Computer Engineering graduate and CCNA-certified professional
+            building practical expertise in Cloud Computing, Linux,
+            Networking, Automation and DevOps.
+          </p>
+
+          <div class="hero-buttons">
+
+            <a href="#projects" class="btn btn-primary">
+              Explore My Projects
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+              Contact Me
+              <i class="fa-regular fa-envelope"></i>
+            </a>
+
+          </div>
+
+          <div class="social-links">
+
+            <a href="https://github.com/TabzKhan"
+               target="_blank"
+               rel="noopener noreferrer">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/taabish-khan-07a9a7211/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- Profile card -->
+
+        <div class="hero-visual reveal">
+
+          <div class="glass-card profile-card">
+
+            <div class="profile-top">
+              <span class="profile-indicator"></span>
+              SYSTEM PROFILE
+              <span class="profile-menu">● ● ●</span>
+            </div>
+
+            <div class="profile-avatar">
+              <img
+                src="assets/images/taabish-profile.jpg"
+                alt="Profile illustration for Taabish Khan"
+              >
+            </div>
+
+            <h3>Taabish Khan</h3>
+
+            <p>Cloud & DevOps Engineering</p>
+
+            <div class="profile-divider"></div>
+
+            <div class="profile-info">
+
+              <div>
+                <span>Education</span>
+                <strong>Computer Engineering</strong>
+              </div>
+
+              <div>
+                <span>University</span>
+                <strong>Mumbai University</strong>
+              </div>
+
+              <div>
+                <span>Certification</span>
+                <strong>Cisco Certified Network Associate (CCNA)</strong>
+                <strong>AWS Certified Solutions Architect </strong>
+                <strong>AWS Certified AI & Cloud Practitioner</strong>
+                <strong>Microsoft Certified: Azure Fundamentals</strong>
+              </div>
+
+              <div>
+                <span>Focus</span>
+                <strong>Cloud / DevOps / SRE / Automation / Solution Architect</strong>
+              </div>
+
+            </div>
+
+            <div class="terminal-mini">
+              <span class="terminal-command">
+                taabish@cloudops:~$ whoami
+              </span>
+
+              <p>
+                Building skills. Automating systems. Exploring the cloud.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="scroll-indicator">
+        SCROLL TO EXPLORE
+        <span></span>
+      </div>
+
+    </section>
+
+
+    <!-- =================================
+         ABOUT SECTION
+    ================================== -->
+
+   
+<!-- ABOUT SECTION -->
+<section class="section section-alt" id="about">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-label">GET TO KNOW ME</span>
+            <h2>About Me</h2>
+            <p>My journey, technical interests and career aspirations.</p>
+        </div>
+
+        <div class="about-grid">
+
+            <!-- PERSONAL INTRODUCTION -->
+            <div class="about-copy reveal">
+                <h3>My Journey</h3>
+
+                <p>
+                    I'm Taabish Khan, a Computer Engineering graduate
+                    passionate about Cloud Computing, DevOps, Linux
+                    administration, networking and automation.
+                </p>
+
+                <p>
+                    After completing my engineering degree, I got an
+                    opportunity to work as a Business Development
+                    Executive at Cargo Consolidators (CCI). Rather than
+                    waiting for an IT opportunity, I decided to gain
+                    corporate exposure, understand business operations,
+                    work with teams and develop my professional
+                    communication skills.
+                </p>
+
+                <p>
+                    This experience helped me understand how businesses
+                    operate, how opportunities are identified and how
+                    teamwork contributes to organizational goals.
+                    However, I gradually realized that my long-term
+                    interests and career aspirations were rooted in
+                    technology.
+                </p>
+
+                <p>
+                    I therefore made a conscious decision to focus on
+                    Cloud Computing and DevOps as my areas of
+                    specialization.
+                </p>
+
+                <h3>What Drives Me</h3>
+
+                <p>
+                    I'm interested in understanding how modern
+                    infrastructure works behind the scenes — from
+                    managing Linux servers and configuring networks
+                    to deploying applications, automating workflows
+                    and monitoring systems.
+                </p>
+
+                <p>
+                    I enjoy learning how different technologies work
+                    together to build reliable, scalable and
+                    well-managed infrastructure.
+                </p>
+
+                <h3>My Career Goal</h3>
+
+                <p>
+                    My goal is to become a skilled Cloud & DevOps
+                    Engineer. I'm continuously learning, experimenting
+                    and building practical projects to prepare myself
+                    for professional opportunities in this field.
+                </p>
+
+                <p>
+                    I'm eager to contribute to a technology-driven
+                    team, learn from experienced engineers and grow
+                    through real-world challenges.
+                </p>
+            </div>
+
+            <!-- EDUCATION AND TECHNICAL JOURNEY -->
+            <div class="about-details reveal">
+
+                <div class="education-card">
+                    <span class="timeline-label">EDUCATION</span>
+                    <h3>Bachelor of Engineering</h3>
+                    <p>Computer Engineering</p>
+                    <p>M H Saboo Siddik Engineering College</p>
+                    <p>University of Mumbai</p>
+                    <strong>CGPA: 8.02 / 10</strong>
+                </div>
+
+                <div class="timeline-heading">
+                    <h3>Hands-on Learning Journey</h3>
+                    <p>Learning by building and experimenting.</p>
+                </div>
+
+                <div class="timeline">
+
+                    <div class="timeline-item reveal">
+                        <span class="timeline-marker"></span>
+                        <div class="timeline-content">
+                            <span class="timeline-label">LINUX & DEVOPS</span>
+                            <h3>CloudOps BuildLab</h3>
+                            <p>
+                                Building a multi-server Linux
+                                infrastructure lab involving application
+                                deployment, Ansible automation,
+                                Prometheus, Grafana, Alertmanager
+                                and HAProxy load balancing.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <span class="timeline-marker"></span>
+                        <div class="timeline-content">
+                            <span class="timeline-label">CLOUD COMPUTING</span>
+                            <h3>AWS Cloud Project</h3>
+                            <p>
+                                Working with AWS cloud services and
+                                developing practical knowledge of
+                                cloud infrastructure, storage,
+                                compute and monitoring.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <span class="timeline-marker"></span>
+                        <div class="timeline-content">
+                            <span class="timeline-label">DEVOPS</span>
+                            <h3>DevOps Project</h3>
+                            <p>
+                                Developing practical skills with
+                                DevOps tools, version control,
+                                automation, CI/CD workflows and
+                                infrastructure management.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <span class="timeline-marker"></span>
+                        <div class="timeline-content">
+                            <span class="timeline-label">NETWORKING</span>
+                            <h3>CCNA Router Lab</h3>
+                            <p>
+                                Practising router configurations,
+                                routing, networking fundamentals
+                                and troubleshooting through
+                                hands-on lab exercises.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- =================================
+         SKILLS SECTION
+    ================================== -->
+
+    <section class="section" id="skills">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+
+          <p class="eyebrow">TECHNICAL EXPERTISE</p>
+
+          <h2>
+            Technical <span class="gradient-text">Skills</span>
+          </h2>
+
+          <p class="section-subtitle">
+            Technologies and tools I've practised or am currently learning.
+            No artificial skill percentages.
+          </p>
+
+        </div>
+
+        <div class="skills-grid">
+
+          <!-- Linux -->
+
+          <div class="glass-card skill-card reveal">
+
+            <h3>
+              <i class="devicon-linux-plain colored"></i>
+              Linux & Administration
+            </h3>
+
+            <div class="skill-list">
+
+              <span>Linux</span>
+              <span>CentOS Stream / Ubuntu / Redhat </span>
+              <span>Shell Scripting</span>
+              <span>Systemd</span>
+              <span>SELinux</span>
+              <span>Firewalld</span>
+              <span>Storage Management / LVM </span>
+              <span>Cron Scheduler / ACLs </span>
+
+            </div>
+
+            <p class="skill-level">HANDS-ON PRACTICE</p>
+
+          </div>
+
+          <!-- Networking -->
+
+          <div class="glass-card skill-card reveal">
+
+            <h3>
+              <i class="fa-solid fa-network-wired"></i>
+              Networking
+            </h3>
+
+            <div class="skill-list">
+
+              <span>CCNA</span>
+              <span>TCP/IP</span>
+              <span>DNS</span>
+              <span>DHCP</span>
+              <span>NAT</span>
+              <span>Routing / RIP / OSPF / EIGRP / BGP / STP </span>
+              <span>VLANs</span>
+              <span>VPN</span>
+              <span>SUBNETTING</span>
+
+            </div>
+
+            <p class="skill-level"> CISCO CCNA CERTIFIED</p>
+
+          </div>
+
+          <!-- Web servers -->
+
+          <div class="glass-card skill-card reveal">
+
+            <h3>
+              <i class="fa-solid fa-server"></i>
+              Web & Application Servers / Sharing Protocols
+            </h3>
+
+            <div class="skill-list">
+
+              <span><i class="devicon-apache-plain colored"></i> Apache</span>
+              <span><i class="devicon-nginx-original colored"></i> Nginx</span>
+              <span>Tomcat</span>
+              <span>Gunicorn</span>
+              <span>HAProxy</span>
+              <span>FTP / VSFTPD </span>
+              <span>SAMBA</span>
+              <span>NFS</span>
+              <span>SSL + TLS </span>
+
+            </div>
+
+            <p class="skill-level">HANDS-ON PRACTICE</p>
+
+          </div>
+
+          <!-- Programming and database -->
+
+          <div class="glass-card skill-card reveal">
+
+            <h3>
+              <i class="fa-solid fa-code"></i>
+              Programming & Database
+            </h3>
+
+            <div class="skill-list">
+
+              <span><i class="devicon-python-plain colored"></i> Python</span>
+              <span><i class="devicon-bash-plain"></i> Bash</span>
+              <span><i class="devicon-mysql-original colored"></i> SQL</span>
+              <span>MariaDB</span>
+              <span>MongoDB</span>
+
+            </div>
+
+            <p class="skill-level">PRACTICAL LEARNING</p>
+
+          </div>
+
+          <!-- Cloud -->
+
+          <div class="glass-card skill-card reveal">
+
+            <h3>
+              <i class="fa-solid fa-cloud"></i>
+              Cloud Platforms
+            </h3>
+
+            <div class="skill-list">
+
+              <span><i class="devicon-amazonwebservices-plain-wordmark colored"></i> AWS</span>
+              <span><i class="devicon-azure-plain colored"></i> Microsoft Azure</span>
+
+            </div>
+
+            <p class="skill-level">CERTIFIED</p>
+
+          </div>
+
+          <!-- Automation and monitoring -->
+
+          <div class="glass-card skill-card reveal">
+
+            <h3>
+              <i class="fa-solid fa-gears"></i>
+              Automation & Monitoring
+            </h3>
+
+            <div class="skill-list">
+
+              <span><i class="devicon-ansible-plain colored"></i> Ansible</span>
+              <span><i class="devicon-git-plain colored"></i> Git</span>
+              <span><i class="devicon-github-original"></i> GitHub</span>
+              <span><i class="devicon-gitlab-plain colored"></i> GitLab</span>
+              <span><i class="devicon-prometheus-original colored"></i> Prometheus</span>
+              <span><i class="devicon-grafana-original colored"></i> Grafana</span>
+              <span>Node Exporter</span>
+
+            </div>
+
+            <p class="skill-level">HANDS-ON PRACTICE</p>
+
+          </div>
+
+        </div>
+
+        <div class="glass-card skill-card reveal" style="margin-top: 20px;">
+
+          <h3>
+            <i class="fa-solid fa-compass"></i>
+            Devops Tools Used
+          </h3>
+
+          <div class="skill-list">
+
+            <span><i class="devicon-docker-plain colored"></i> Docker</span>
+            <span><i class="devicon-kubernetes-plain colored"></i> Kubernetes</span>
+            <span><i class="devicon-terraform-plain colored"></i> Terraform</span>
+            <span>CI/CD / Jenkins</span>
+            <span>Maven</span>
+            <span>Sonarqube</span>
+            
+
+          </div>
+
+          <p class="skill-level">LEARNING / EXPLORING</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =================================
+         PROJECTS SECTION
+    ================================== -->
+
+    <section class="section section-alt" id="projects">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+
+          <p class="eyebrow">MY PRACTICAL WORK</p>
+
+          <h2>
+            Featured <span class="gradient-text">Projects</span>
+          </h2>
+
+          <p class="section-subtitle">
+            Infrastructure and application projects built through
+            hands-on labs and practical learning.
+          </p>
+
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- CloudOps BuildLab -->
+
+          <article class="glass-card project-card reveal">
+
+            <div class="project-visual visual-cloudops">
+
+              <span class="visual-symbol">
+                <i class="fa-solid fa-cloud"></i>
+              </span>
+
+              <span class="visual-label">INFRASTRUCTURE PROJECT</span>
+
+            </div>
+
+            <div class="project-body">
+
+              <div class="project-meta">
+
+                <span class="project-number">01</span>
+
+                <span class="status status-progress">
+                  IN PROGRESS
+                </span>
+
+              </div>
+
+              <h3>CloudOps BuildLab</h3>
+
+              <p>
+                A multi-server infrastructure lab combining Linux
+                administration, automation, application deployment,
+                monitoring, backup, load balancing and secure access.
+              </p>
+
+              <div class="tech-logos">
+
+                <i class="devicon-linux-plain colored"></i>
+                <i class="devicon-ansible-plain colored"></i>
+                <i class="devicon-python-plain colored"></i>
+                <i class="devicon-grafana-original colored"></i>
+
+              </div>
+
+              <a href="https://github.com/YOUR-GITHUB-USERNAME"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="project-link">
+                GitHub Profile
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+
+            </div>
+
+          </article>
+
+
+          <!-- Monitoring -->
+
+          <article class="glass-card project-card reveal">
+
+            <div class="project-visual visual-monitor">
+
+              <span class="visual-symbol">
+                <i class="fa-solid fa-chart-line"></i>
+              </span>
+
+              <span class="visual-label">MONITORING PROJECT</span>
+
+            </div>
+
+            <div class="project-body">
+
+              <div class="project-meta">
+
+                <span class="project-number">02</span>
+
+                <span class="status status-progress">
+                  IN PROGRESS
+                </span>
+
+              </div>
+
+              <h3>Server Monitoring & Alerting</h3>
+
+              <p>
+                Configured Prometheus and Node Exporter for metrics,
+                Grafana for dashboards, and Alertmanager for alert handling.
+              </p>
+
+              <div class="tech-logos">
+
+                <i class="devicon-prometheus-original colored"></i>
+                <i class="devicon-grafana-original colored"></i>
+
+              </div>
+
+              <span class="project-link muted-link">
+                Practical lab project
+              </span>
+
+            </div>
+
+          </article>
+
+
+          <!-- Employee dashboard -->
+
+          <article class="glass-card project-card reveal">
+
+            <div class="project-visual visual-web">
+
+              <span class="visual-symbol">
+                <i class="fa-solid fa-window-maximize"></i>
+              </span>
+
+              <span class="visual-label">APPLICATION DEPLOYMENT</span>
+
+            </div>
+
+            <div class="project-body">
+
+              <div class="project-meta">
+
+                <span class="project-number">03</span>
+
+                <span class="status status-complete">
+                  BUILT IN LAB
+                </span>
+
+              </div>
+
+              <h3>Employee Dashboard</h3>
+
+              <p>
+                Deployed a Flask application with Gunicorn and MariaDB,
+                behind Apache and Nginx, managed through systemd.
+              </p>
+
+              <div class="tech-logos">
+
+                <i class="devicon-python-plain colored"></i>
+                <i class="devicon-flask-original"></i>
+                <i class="devicon-mysql-original colored"></i>
+
+              </div>
+
+              <span class="project-link muted-link">
+                Practical lab project
+              </span>
+
+            </div>
+
+          </article>
+
+
+          <!-- HAProxy -->
+
+          <article class="glass-card project-card reveal">
+
+            <div class="project-visual visual-network">
+
+              <span class="visual-symbol">
+                <i class="fa-solid fa-diagram-project"></i>
+              </span>
+
+              <span class="visual-label">HIGH AVAILABILITY</span>
+
+            </div>
+
+            <div class="project-body">
+
+              <div class="project-meta">
+
+                <span class="project-number">04</span>
+
+                <span class="status status-complete">
+                  BUILT IN LAB
+                </span>
+
+              </div>
+
+              <h3>HAProxy Load Balancing</h3>
+
+              <p>
+                Configured round-robin traffic distribution,
+                backend health checks, failure detection and recovery
+                testing across CentOS and Ubuntu web servers.
+              </p>
+
+              <div class="tech-logos">
+
+                <i class="devicon-linux-plain colored"></i>
+
+              </div>
+
+              <span class="project-link muted-link">
+                Practical lab project
+              </span>
+
+            </div>
+
+          </article>
+
+
+          <!-- Future project -->
+
+          <article class="glass-card project-card reveal">
+
+            <div class="project-visual visual-web">
+
+              <span class="visual-symbol">
+                <i class="fa-solid fa-shield-halved"></i>
+              </span>
+
+              <span class="visual-label">WEB INFRASTRUCTURE</span>
+
+            </div>
+
+            <div class="project-body">
+
+              <div class="project-meta">
+
+                <span class="project-number">05</span>
+
+                <span class="status status-planned">
+                  PLANNED
+                </span>
+
+              </div>
+
+              <h3>Secure Multi-tier Web Server</h3>
+
+              <p>
+                Planned infrastructure project involving Nginx,
+                Tomcat, MariaDB, application deployment and
+                security configuration.
+              </p>
+
+              <div class="tech-logos">
+
+                <i class="devicon-nginx-original colored"></i>
+                <i class="devicon-apache-plain colored"></i>
+
+              </div>
+
+              <span class="project-link muted-link">
+                Planned project
+              </span>
+
+            </div>
+
+          </article>
+
+
+          <!-- Future project -->
+
+          <article class="glass-card project-card reveal">
+
+            <div class="project-visual visual-network">
+
+              <span class="visual-symbol">
+                <i class="fa-solid fa-network-wired"></i>
+              </span>
+
+              <span class="visual-label">NETWORK ENGINEERING</span>
+
+            </div>
+
+            <div class="project-body">
+
+              <div class="project-meta">
+
+                <span class="project-number">06</span>
+
+                <span class="status status-planned">
+                  PLANNED
+                </span>
+
+              </div>
+
+              <h3>Linux Router Lab</h3>
+
+              <p>
+                Planned networking lab covering routing, NAT,
+                firewall, DHCP, DNS and Linux-based network services.
+              </p>
+
+              <div class="tech-logos">
+
+                <i class="devicon-linux-plain colored"></i>
+
+              </div>
+
+              <span class="project-link muted-link">
+                Planned project
+              </span>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =================================
+         CERTIFICATIONS SECTION
+    ================================== -->
+
+    <section class="section" id="certifications">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+
+          <p class="eyebrow">PROFESSIONAL CREDENTIALS</p>
+
+          <h2>
+            Certifications & <span class="gradient-text">Learning</span>
+          </h2>
+
+          <p class="section-subtitle">
+            Professional certifications and platform knowledge.
+          </p>
+
+        </div>
+
+
+<div class="cert-grid">
+
+    <!-- Cisco CCNA -->
+    <div class="glass-card cert-card reveal">
+        <div class="cert-icon">
+            <img class="brand-logo"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Cisco_logo_blue_2016.svg"
+                 alt="Cisco logo">
+        </div>
+
+        <span class="status status-complete">ACHIEVED</span>
+
+        <h3>Cisco CCNA</h3>
+
+        <p>
+            Cisco Certified Network Associate
+            (200-301 CCNA).
+        </p>
+
+        <span class="small-muted">Cisco</span>
+    </div>
+
+    <!-- AWS Certifications -->
+    <div class="glass-card cert-card reveal">
+        <div class="cert-icon">
+            <i class="devicon-amazonwebservices-plain-wordmark colored"></i>
+        </div>
+
+        <span class="status status-complete">1 ACHIEVED</span>
+
+        <h3>AWS Certifications</h3>
+
+        <p>
+            <strong>AWS Certified Cloud Practitioner</strong>
+            <br>Achieved
+            <br><br>
+            <strong>AWS Solutions Architect – Associate</strong>
+            <br>Planned
+            <br><br>
+            <strong>AWS Certified AI Practitioner</strong>
+            <br>Planned
+        </p>
+
+        <span class="small-muted">Amazon Web Services</span>
+    </div>
+
+    <!-- Microsoft Azure -->
+    <div class="glass-card cert-card reveal">
+        <div class="cert-icon">
+            <i class="devicon-azure-plain colored"></i>
+        </div>
+
+        <span class="status status-planned">PLANNED</span>
+
+        <h3>Microsoft Azure</h3>
+
+        <p>
+            Microsoft Azure Fundamentals
+            <br>
+            AZ-900
+        </p>
+
+        <span class="small-muted">Microsoft</span>
+    </div>
+
+    <!-- Institute Course Certificates -->
+    <div class="glass-card cert-card reveal">
+        <div class="cert-icon iso-icon">
+            <span>QMS</span>
+        </div>
+
+        <span class="status status-planned">PENDING</span>
+
+        <h3>ISO 9001:2015</h3>
+
+        <p>
+            Four institute course-completion certificates
+            planned for:
+            <br>CCNA
+            <br>Linux
+            <br>AWS Cloud
+            <br>DevOps
+        </p>
+
+        <span class="small-muted">
+            Institute-issued certificates
+        </span>
+    </div>
+
+</div>
+
+<p class="cert-note">
+    Achieved credentials are distinguished from planned
+    certifications and pending institute course certificates.
+</p>
+
+
+      </div>
+
+    </section>
+
+
+    <!-- =================================
+         CONTACT SECTION
+    ================================== -->
+
+    <section class="section section-alt" id="contact">
+
+      <div class="container contact-container">
+
+        <div class="section-heading reveal">
+
+          <p class="eyebrow">LET'S CONNECT</p>
+
+          <h2>
+            Get In <span class="gradient-text">Touch</span>
+          </h2>
+
+          <p class="section-subtitle">
+            Interested in Cloud, Linux, infrastructure and DevOps?
+            Feel free to connect.
+          </p>
+
+        </div>
+
+        <div class="glass-card contact-card reveal">
+
+          <div class="contact-item">
+
+            <span class="contact-icon">
+              <i class="fa-regular fa-envelope"></i>
+            </span>
+
+            <div>
+
+              <span class="small-muted">EMAIL</span>
+
+              <a href="mailto:khantaabish055@gmail.com">
+                khantaabish055@gmail.com
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <div class="contact-item">
+
+            <span class="contact-icon">
+              <i class="fa-brands fa-github"></i>
+            </span>
+
+            <div>
+
+              <span class="small-muted">GITHUB</span>
+
+              <a href="https://github.com/TabzKhan"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                https://github.com/TabzKhan
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <div class="contact-item">
+
+            <span class="contact-icon">
+              <i class="fa-brands fa-linkedin"></i>
+            </span>
+
+            <div>
+
+              <span class="small-muted">LINKEDIN</span>
+
+              <a href="https://www.linkedin.com/in/taabish-khan-07a9a7211/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Connect on LinkedIn
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =================================
+       FOOTER
+  ================================== -->
+
+  <footer class="footer">
+
+    <div class="container footer-content">
+
+      <p>
+        © <span id="currentYear"></span> Taabish Khan.
+        Built with curiosity and code.
+      </p>
+
+      <a href="#home" class="back-top">
+        Back to top ↑
+      </a>
+
+    </div>
+
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script src="assets/js/script.js"></script>
+
+  <script>
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
